@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Amrita! 👋
 
-<!--
-**chaurasiaamrita5/chaurasiaamrita5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a BCA professional currently studying at Allenhouse. I am passionate about technology, databases, and patterns, with a strong focus on building a career in **Data Analytics**.
 
-Here are some ideas to get you started:
+### 🛠️ Technical Skills & Tools
+- **Languages:** Python, SQL
+- **Data & Analytics:** Excel, Power BI / Tableau
+- **Core Concepts:** Database Management Systems (DBMS)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 Strengths & Soft Skills
+- **Adaptability & Discipline**
+- **Leadership & Problem-solving**
+
+### 🏆 Beyond Tech (Extra-Curriculars)
+- 🏀 State-level Basketball Player
+- 🏏 Secured 2nd Position in Cricket at Oorja
+
+---
+
+### 🎯 Career Objective
+Looking for opportunities where I can apply my technical tools and data-driven problem-solving skills to derive meaningful data insights. 
+
+📫 **How to reach me:** https://www.linkedin.com/in/amrita-chaurasia-338857329
